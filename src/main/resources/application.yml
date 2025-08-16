@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: swing-trading-app
+
+  data:
+    mongodb:
+      uri: ${DATA_MONGODB_URI}
+      database: StocksDb
+      auto-index-creation: true
+
+kite:
+  api:
+    key: ${KITE_API_KEY}
+    secret: ${KITE_API_SECRET}
+  userid: ${KITE_USERID}

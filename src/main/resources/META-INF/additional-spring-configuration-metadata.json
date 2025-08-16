@@ -1,0 +1,17 @@
+{"properties": [
+  {
+    "name": "kite.api.key",
+    "type": "java.lang.String",
+    "description": "api key for kite connect"
+  },
+  {
+    "name": "kite.api.secret",
+    "type": "java.lang.String",
+    "description": "api secret key for kite connect"
+  },
+  {
+    "name": "kite.userid",
+    "type": "java.lang.String",
+    "description": "user id of kite account"
+  }
+]}
